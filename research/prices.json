@@ -1,0 +1,43 @@
+{
+  "brand": "Beit El Hrajle",
+  "products": [
+    {
+      "title": "Blackberry Jam (Jar) \u2013 Beit El Hrajle",
+      "url": "https://madebynaturelb.com/shop/blackberry-jam-jar-beit-el-hrajle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Blackberry-Jam-Jar-Beit-El-Hrajle-scaled.jpeg",
+      "price": "11.50",
+      "file": "blackberry-jam-jar-beit-el-hrajle.jpeg"
+    },
+    {
+      "title": "Kashkawan Cow (KG) \u2013 Beit El Hrajle",
+      "url": "https://madebynaturelb.com/shop/cow-kashkawankg-beit-el-hrajle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Kashkawan-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
+      "price": "28.00",
+      "file": "cow-kashkawankg-beit-el-hrajle.jpeg"
+    },
+    {
+      "title": "Cypriot Cow (KG) \u2013 Beit El Hrajle",
+      "url": "https://madebynaturelb.com/shop/cow-cypriot-kg-beit-el-hrajle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Cypriot-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
+      "price": "21.50",
+      "file": "cow-cypriot-kg-beit-el-hrajle.jpeg"
+    },
+    {
+      "title": "Ricotta Salata & Oregano Cow (KG) \u2013 Beit El Hrajle",
+      "url": "https://madebynaturelb.com/shop/cow-ricotta-salata-oregano-kg-beit-el-hrajle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Ricotta-Salata-Oregano-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
+      "price": "21.50",
+      "file": "cow-ricotta-salata-oregano-kg-beit-el-hrajle.jpeg"
+    },
+    {
+      "title": "Ricotta Dessert Cow (KG) \u2013 Beit El Hrajle",
+      "url": "https://madebynaturelb.com/shop/cow-ricotta-dessert-kg-beit-el-hrajle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Ricotta-Dessert-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
+      "price": "17.00",
+      "file": "cow-ricotta-dessert-kg-beit-el-hrajle.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=bet-el-hrajle"
+}
