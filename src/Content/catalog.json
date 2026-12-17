@@ -1,43 +1,105 @@
 {
   "brand": "Beit El Hrajle",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=bet-el-hrajle",
+  "category": "The cheese board",
+  "tagline": "A slice and a spoonful",
+  "intro": "Build a board around kashkawan, salted ricotta and a jar of blackberry jam.",
+  "about": "Beit El Hrajle offers jams and cheese, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/blackberry-jam-jar-beit-el-hrajle.jpeg",
+  "story": "/images/cow-kashkawankg-beit-el-hrajle.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Blackberry Jam (Jar) \u2013 Beit El Hrajle",
-      "url": "https://madebynaturelb.com/shop/blackberry-jam-jar-beit-el-hrajle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Blackberry-Jam-Jar-Beit-El-Hrajle-scaled.jpeg",
-      "price": "11.50",
-      "file": "blackberry-jam-jar-beit-el-hrajle.jpeg"
+      "id": "blackberry-jam-jar",
+      "name": "Blackberry Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Blackberry Jam (Jar), from Beit El Hrajle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 11.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/blackberry-jam-jar-beit-el-hrajle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/blackberry-jam-jar-beit-el-hrajle/"
     },
     {
-      "title": "Kashkawan Cow (KG) \u2013 Beit El Hrajle",
-      "url": "https://madebynaturelb.com/shop/cow-kashkawankg-beit-el-hrajle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Kashkawan-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
-      "price": "28.00",
-      "file": "cow-kashkawankg-beit-el-hrajle.jpeg"
+      "id": "kashkawan-cow-kg",
+      "name": "Kashkawan Cow (KG)",
+      "collection": "Cheese",
+      "audience": "Discover",
+      "family": "",
+      "description": "Kashkawan Cow (KG), from Beit El Hrajle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 28.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cow-kashkawankg-beit-el-hrajle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cow-kashkawankg-beit-el-hrajle/"
     },
     {
-      "title": "Cypriot Cow (KG) \u2013 Beit El Hrajle",
-      "url": "https://madebynaturelb.com/shop/cow-cypriot-kg-beit-el-hrajle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Cypriot-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
-      "price": "21.50",
-      "file": "cow-cypriot-kg-beit-el-hrajle.jpeg"
+      "id": "cypriot-cow-kg",
+      "name": "Cypriot Cow (KG)",
+      "collection": "Cheese",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cypriot Cow (KG), from Beit El Hrajle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 21.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cow-cypriot-kg-beit-el-hrajle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cow-cypriot-kg-beit-el-hrajle/"
     },
     {
-      "title": "Ricotta Salata & Oregano Cow (KG) \u2013 Beit El Hrajle",
-      "url": "https://madebynaturelb.com/shop/cow-ricotta-salata-oregano-kg-beit-el-hrajle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Ricotta-Salata-Oregano-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
-      "price": "21.50",
-      "file": "cow-ricotta-salata-oregano-kg-beit-el-hrajle.jpeg"
+      "id": "ricotta-salata-oregano-cow-kg",
+      "name": "Ricotta Salata & Oregano Cow (KG)",
+      "collection": "Cheese",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ricotta Salata & Oregano Cow (KG), from Beit El Hrajle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 21.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cow-ricotta-salata-oregano-kg-beit-el-hrajle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cow-ricotta-salata-oregano-kg-beit-el-hrajle/"
     },
     {
-      "title": "Ricotta Dessert Cow (KG) \u2013 Beit El Hrajle",
-      "url": "https://madebynaturelb.com/shop/cow-ricotta-dessert-kg-beit-el-hrajle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/Ricotta-Dessert-Cow-KG-Beit-El-Hrajle-scaled.jpeg",
-      "price": "17.00",
-      "file": "cow-ricotta-dessert-kg-beit-el-hrajle.jpeg"
+      "id": "ricotta-dessert-cow-kg",
+      "name": "Ricotta Dessert Cow (KG)",
+      "collection": "Cheese",
+      "audience": "Discover",
+      "family": "",
+      "description": "Ricotta Dessert Cow (KG), from Beit El Hrajle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 17.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cow-ricotta-dessert-kg-beit-el-hrajle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cow-ricotta-dessert-kg-beit-el-hrajle/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=bet-el-hrajle"
+  "services": [],
+  "branches": []
 }
